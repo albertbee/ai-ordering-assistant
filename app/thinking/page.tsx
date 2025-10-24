@@ -14,7 +14,7 @@ export default function ThinkingPage() {
     // Get user input from sessionStorage
     const input = sessionStorage.getItem("userInput")
     if (!input) {
-      router.push("/think")
+      router.push("/thinking")
       return
     }
     setUserInput(input)
